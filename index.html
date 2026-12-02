@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eder Diez Gómez · Ingeniería Mecánica y drones</title>
+  <meta name="description" content="Portfolio de Eder Diez Gómez, estudiante de Ingeniería Mecánica en la UPV/EHU que construye drones FPV y páginas web.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Eder Diez Gómez · Ingeniería Mecánica y drones">
+  <meta property="og:description" content="Estudiante de Ingeniería Mecánica (UPV/EHU) · Constructor de drones y proyectos propios.">
+  <meta property="og:image" content="https://ederdiez.github.io/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Roboto:wght@100;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+<!-- Dibujo del dron reutilizable (<use href="#quad">) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="quad" viewBox="0 0 400 400">
+    <g fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M120 120l160 160M280 120L120 280" stroke-width="4"/>
+      <rect x="168" y="160" width="64" height="80" rx="8"/>
+      <rect x="182" y="174" width="36" height="22" rx="3"/>
+      <circle cx="120" cy="120" r="13"/><circle cx="280" cy="120" r="13"/>
+      <circle cx="120" cy="280" r="13"/><circle cx="280" cy="280" r="13"/>
+      <g stroke-dasharray="3 5">
+        <circle cx="120" cy="120" r="62"/><circle cx="280" cy="120" r="62"/>
+        <circle cx="120" cy="280" r="62"/><circle cx="280" cy="280" r="62"/>
+      </g>
+    </g>
+  </symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">eder<b>_</b></a>
+    <nav aria-label="Secciones">
+      <a href="#evolucion">Hardware</a>
+      <a href="#software">Software</a>
+      <a href="#logros">Logros</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= CARTEL DE APERTURA ================= -->
+<section class="poster" id="inicio">
+  <div class="head tech">
+    <span>Portfolio · Eder Diez Gómez</span>
+    <span>Serie 01 · drones FPV</span>
+  </div>
+
+  <div class="stage">
+    <svg class="rig" viewBox="0 0 400 400" aria-hidden="true"><use href="#quad"/></svg>
+    <svg class="word" viewBox="0 0 660 240" role="img" aria-label="Eder">
+      <text x="330" y="222" text-anchor="middle" textLength="640" lengthAdjust="spacingAndGlyphs"
+            font-family="Space Grotesk, sans-serif" font-size="280" fill="none" stroke="#e9e8e1" stroke-width="4">EDER</text>
+    </svg>
+  </div>
+
+  <div class="foot">
+    <p class="desc-l tech">Ingeniería mecánica<br>UPV/EHU · 2025 – actualidad</p>
+    <div>
+      <p class="desc-r">Monto, sueldo y vuelo drones FPV.<br>Si se estrella, lo vuelvo a construir mejor.</p>
+      <div class="controls">
+        <a class="ctl signal" href="#evolucion">Ver proyectos</a>
+        <a class="ctl ghost" href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>montado a mano ·</span><span>soldado a mano ·</span><span>estrellado ·</span><span>reconstruido ·</span><span>menos de 200 g ·</span>
+    <span>montado a mano ·</span><span>soldado a mano ·</span><span>estrellado ·</span><span>reconstruido ·</span><span>menos de 200 g ·</span>
+  </div>
+</div>
+
+<!-- ================= HARDWARE ================= -->
+<section class="band dark" id="evolucion">
+  <div class="story-head reveal">
+    <span class="label">Hardware · 2025 → 2026</span>
+    <h2>Del Mesías a Resurrection</h2>
+    <p>Dos drones, un accidente y un año de por medio. Desliza para ver cómo pasé de 685 g a menos de 200.</p>
+  </div>
+
+  <!-- Historia por pasos: el panel de la izquierda se queda fijo y cambia según el paso visible (main.js) -->
+  <div class="story" data-step="1">
+    <div class="st-stage" aria-hidden="true">
+      <div class="st-read">
+        <span class="st-w"><span class="st-lt" hidden>&lt;&nbsp;</span><span class="st-num">685</span>&nbsp;g</span>
+        <span class="st-cap tech">El Mesías · 2025</span>
+      </div>
+      <svg class="st-funnel" viewBox="0 0 400 610" font-family="Space Grotesk, sans-serif">
+        <use class="st-big" href="#quad" x="115" y="5" width="170" height="170"/>
+      <g class="st-band"><polygon points="10,190 390,190 371,246 29,246"/><text x="200" y="223">5" · 685 g</text></g>
+      <g class="st-band"><polygon points="32,254 368,254 349,310 51,310"/><text x="200" y="287">Estrellado</text></g>
+      <g class="st-band"><polygon points="54,318 346,318 327,374 73,374"/><text x="200" y="351">Objetivo &lt; 250 g</text></g>
+      <g class="st-band"><polygon points="76,382 324,382 305,438 95,438"/><text x="200" y="415">AIO · 1504 · 650 mAh</text></g>
+      <g class="st-band"><polygon points="98,446 302,446 283,502 117,502"/><text x="200" y="479">2,5" · &lt; 200 g</text></g>
+        <use class="st-small" href="#quad" x="157.5" y="520" width="85" height="85"/>
+      </svg>
+    </div>
+
+    <ol class="st-steps">
+      <li class="st-step" data-w="685" data-cap="El Mesías · 2025">
+        <span class="label">01 · 2025</span>
+        <h3>El Mesías</h3>
+        <p>Mi primer dron FPV: 5 pulgadas, motores 2205 y 685 g. Lo monté y soldé desde cero para aprender a montar, hacer freestyle y grabar vídeo con una cámara de acción encima.</p>
+        <img class="st-photo" src="media/mesias-1.webp" width="1024" height="1536" loading="lazy" style="object-position: 50% 60%"
+             alt="El Mesías, dron FPV de 5 pulgadas con motores 2205 y una cámara de acción montada">
+      </li>
+      <li class="st-step" data-w="685" data-cap="El Mesías · estrellado">
+        <span class="label">02 · El accidente</span>
+        <h3>Se estrelló</h3>
+        <p>El Mesías acabó estrellado. En vez de repararlo sin más, decidí empezar otro dron con todo lo que había aprendido.</p>
+      </li>
+      <li class="st-step" data-w="250" data-lt data-cap="Objetivo">
+        <span class="label">03 · El reto</span>
+        <h3>Por debajo de 250 g</h3>
+        <p>Quería algo más ambicioso: un 2,5 pulgadas por debajo de 250 g, el umbral para volar con menos requisitos legales en muchos países, y con potencia de sobra para freestyle.</p>
+      </li>
+      <li class="st-step" data-w="250" data-lt data-cap="Objetivo">
+        <span class="label">04 · El montaje</span>
+        <h3>Menos sitio, más ingenio</h3>
+        <p>Una placa All-in-One junta controladora y ESC. Motores 1504 de 3800 KV y una LiPo 4S de 650 mAh. Mantuve la misma radio y el mismo vídeo. En 2,5 pulgadas casi no hay sitio: tuve que replantear dónde y cómo iba cada componente.</p>
+        <img class="st-photo" src="media/resurrection-3.webp" width="1086" height="1448" loading="lazy"
+             alt="Interior de Resurrection: placa All-in-One, condensador y cableado sujeto con bridas">
+      </li>
+      <li class="st-step" data-w="200" data-lt data-cap="Resurrection · 2026 · con batería">
+        <span class="label">05 · 2026</span>
+        <h3>Resurrection</h3>
+        <p>Menos de 200 g con batería, muy lejos del límite de 250 g. La mitad de tamaño, y mis habilidades de montaje un paso más allá.</p>
+        <img class="st-photo" src="media/resurrection-1.webp" width="1086" height="1448" loading="lazy"
+             alt="Resurrection terminado: dron FPV de 2,5 pulgadas sobre fondo gris oscuro">
+        <div class="links">
+          <a class="res" href="proyectos/mesias.html">El Mesías →</a>
+          <a class="res" href="proyectos/resurrection.html">Resurrection →</a>
+        </div>
+      </li>
+    </ol>
+  </div>
+
+  <div class="cols">
+    <div>
+      <span class="label" style="color:var(--util)">Cara a cara</span>
+      <h2>Los dos, lado a lado</h2>
+      <p>Misma radio y mismo vídeo; todo lo demás, elegido de nuevo para caber en la mitad de tamaño.</p>
+    </div>
+    <div class="scroll-x">
+      <table>
+        <thead><tr><th></th><th>El Mesías · v1</th><th>Resurrection · v2</th></tr></thead>
+        <tbody>
+          <tr><td>Tamaño</td><td>5"</td><td>2,5"</td></tr>
+          <tr><td>Peso</td><td>685 g</td><td>&lt; 200 g con batería</td></tr>
+          <tr><td>Motores</td><td>2205</td><td>1504 · 3800 KV</td></tr>
+          <tr><td>Electrónica</td><td>FC + ESC 60 A separados</td><td>All-in-One (FC + ESC)</td></tr>
+          <tr><td>Batería</td><td>LiPo 4S 1650 mAh</td><td>LiPo 4S 650 mAh</td></tr>
+          <tr><td>Radio</td><td>ExpressLRS 2,4 GHz</td><td>ExpressLRS 2,4 GHz</td></tr>
+          <tr><td>Vídeo</td><td>Analógico 5,8 GHz</td><td>Analógico 5,8 GHz</td></tr>
+          <tr><td>Lección</td><td>Soldar y montar bien</td><td>Distribuir en muy poco espacio</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</section>
+
+<!-- ================= EVOLUCIÓN (banda técnica) ================= -->
+<section class="chapter" id="hardware" data-nav="evolucion">
+  <h2 class="tab">hardware</h2>
+  <p class="statement">Dos drones FPV. Cada componente elegido, montado y soldado por mí.</p>
+
+  <div class="tiles">
+    <article class="tile reveal">
+      <img class="shot" src="media/mesias-1.webp" width="1024" height="1536" loading="lazy" style="object-position: 50% 60%"
+           alt="El Mesías, dron FPV de 5 pulgadas con cámara de acción, sobre fondo gris oscuro">
+
+      <div class="row"><span class="name">El Mesías · v1</span><span class="meta">FPV 5" · 4S</span><a class="ctl" href="proyectos/mesias.html">Ver</a></div>
+    </article>
+
+    <article class="tile reveal">
+      <img class="shot" src="media/resurrection-1.webp" width="1086" height="1448" loading="lazy"
+           alt="Resurrection, dron FPV de 2,5 pulgadas, sobre fondo gris oscuro">
+
+      <div class="row"><span class="name">Resurrection · v2</span><span class="meta">FPV 2,5" · &lt;200 g</span><a class="ctl" href="proyectos/resurrection.html">Ver</a></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ================= SOFTWARE ================= -->
+<section class="chapter assembly" id="software">
+  <h2 class="tab black">software</h2>
+  <p class="statement">Programo en C y Python, calculo con Wolfram Mathematica y hago webs con HTML, CSS y JavaScript.</p>
+
+  <article class="nn reveal">
+    <div class="nn-text">
+      <span class="label">Redes neuronales</span>
+      <h3>Desde cero, con las matemáticas a la vista</h3>
+      <p>Tengo conocimiento básico de cómo crear redes neuronales desde cero y de las matemáticas que hay detrás de ellas.</p>
+      <a class="res" href="https://github.com/ederdiez/GEVS">Ejemplo: GEVS, agentes con su propia red neuronal →</a>
+    </div>
+    <figure class="nn-fig">
+      <svg class="nn-graph" viewBox="0 0 420 300" role="img" aria-label="Esquema de una red neuronal de cuatro capas con señales recorriéndola">
+        <g class="e"><path d="M40 75L153 50"/><path d="M40 75L153 100"/><path d="M40 75L153 150"/><path d="M40 75L153 200"/><path d="M40 75L153 250"/><path d="M40 150L153 50"/><path d="M40 150L153 100"/><path d="M40 150L153 150"/><path d="M40 150L153 200"/><path d="M40 150L153 250"/><path d="M40 225L153 50"/><path d="M40 225L153 100"/><path d="M40 225L153 150"/><path d="M40 225L153 200"/><path d="M40 225L153 250"/><path d="M153 50L267 50"/><path d="M153 50L267 100"/><path d="M153 50L267 150"/><path d="M153 50L267 200"/><path d="M153 50L267 250"/><path d="M153 100L267 50"/><path d="M153 100L267 100"/><path d="M153 100L267 150"/><path d="M153 100L267 200"/><path d="M153 100L267 250"/><path d="M153 150L267 50"/><path d="M153 150L267 100"/><path d="M153 150L267 150"/><path d="M153 150L267 200"/><path d="M153 150L267 250"/><path d="M153 200L267 50"/><path d="M153 200L267 100"/><path d="M153 200L267 150"/><path d="M153 200L267 200"/><path d="M153 200L267 250"/><path d="M153 250L267 50"/><path d="M153 250L267 100"/><path d="M153 250L267 150"/><path d="M153 250L267 200"/><path d="M153 250L267 250"/><path d="M267 50L380 100"/><path d="M267 50L380 200"/><path d="M267 100L380 100"/><path d="M267 100L380 200"/><path d="M267 150L380 100"/><path d="M267 150L380 200"/><path d="M267 200L380 100"/><path d="M267 200L380 200"/><path d="M267 250L380 100"/><path d="M267 250L380 200"/></g>
+        <g class="p"><path d="M40 75L153 50" pathLength="100" style="--l:0"/><path d="M40 75L153 200" pathLength="100" style="--l:0"/><path d="M40 150L153 100" pathLength="100" style="--l:0"/><path d="M40 150L153 250" pathLength="100" style="--l:0"/><path d="M40 225L153 150" pathLength="100" style="--l:0"/><path d="M153 50L267 50" pathLength="100" style="--l:1"/><path d="M153 50L267 200" pathLength="100" style="--l:1"/><path d="M153 100L267 100" pathLength="100" style="--l:1"/><path d="M153 100L267 250" pathLength="100" style="--l:1"/><path d="M153 150L267 150" pathLength="100" style="--l:1"/><path d="M153 200L267 50" pathLength="100" style="--l:1"/><path d="M153 200L267 200" pathLength="100" style="--l:1"/><path d="M153 250L267 100" pathLength="100" style="--l:1"/><path d="M153 250L267 250" pathLength="100" style="--l:1"/><path d="M267 100L380 100" pathLength="100" style="--l:2"/><path d="M267 150L380 200" pathLength="100" style="--l:2"/><path d="M267 250L380 100" pathLength="100" style="--l:2"/></g>
+        <g class="v"><circle cx="40" cy="75" r="11" style="--l:0"/><circle cx="40" cy="150" r="11" style="--l:0"/><circle cx="40" cy="225" r="11" style="--l:0"/><circle cx="153" cy="50" r="11" style="--l:1"/><circle cx="153" cy="100" r="11" style="--l:1"/><circle cx="153" cy="150" r="11" style="--l:1"/><circle cx="153" cy="200" r="11" style="--l:1"/><circle cx="153" cy="250" r="11" style="--l:1"/><circle cx="267" cy="50" r="11" style="--l:2"/><circle cx="267" cy="100" r="11" style="--l:2"/><circle cx="267" cy="150" r="11" style="--l:2"/><circle cx="267" cy="200" r="11" style="--l:2"/><circle cx="267" cy="250" r="11" style="--l:2"/><circle cx="380" cy="100" r="11" style="--l:3"/><circle cx="380" cy="200" r="11" style="--l:3"/></g>
+      </svg>
+      <figcaption class="tech">a<sup>(l)</sup> = σ(W<sup>(l)</sup> a<sup>(l−1)</sup> + b<sup>(l)</sup>)</figcaption>
+    </figure>
+  </article>
+
+  <div class="code">
+    <div class="code-head reveal">
+      <div>
+        <span class="label"><svg class="gh" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg> GitHub · repositorios públicos</span>
+        <h3>Mi código en GitHub</h3>
+        <p class="muted">Mis proyectos de software más destacados, cargados directamente desde mi cuenta.</p>
+      </div>
+      <a class="ctl ghost" href="https://github.com/ederdiez">Ver todos en github.com/ederdiez ↗</a>
+    </div>
+    <div class="caption-grid" id="repos">
+      <article class="card"><h3><a href="https://github.com/ederdiez/GEVS">GEVS</a></h3><p>Simulación de sociedades artificiales con Python y pygame: cada agente tiene su propia red neuronal, aprende en vida y evoluciona con las generaciones.</p><ul class="tags"><li class="tag">Python</li></ul><span class="src">github.com/ederdiez/GEVS ↗</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LOGROS ================= -->
+<section class="chapter" id="logros">
+  <h2 class="tab black">en concurso</h2>
+  <p class="statement">Dos concursos, dos primeros puestos y un mismo proyecto: Electrobump.</p>
+  <ol class="timeline">
+    <li class="reveal">
+      <span class="tech">2024</span>
+      <div>
+        <h3>Youlead · EDEM</h3>
+        <p class="muted">EDEM Escuela de Empresarios · Marina de Empresas, Valencia</p>
+        <p>Proyecto presentado: <a href="https://electrobump.netlify.app/">Electrobump</a></p>
+      </div>
+      <span class="badge first">1.º puesto</span>
+    </li>
+    <li class="reveal">
+      <span class="tech">2024</span>
+      <div>
+        <h3>Making Cities 2030</h3>
+        <p class="muted">Deusto Cities Lab · Universidad de Deusto (Bilbao), con BBVA · desarrollo urbano sostenible</p>
+        <p>Proyecto presentado: <a href="https://electrobump.netlify.app/">Electrobump</a> · premio de 2.000 €</p>
+      </div>
+      <span class="badge first">1.º puesto</span>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= HABILIDADES ================= -->
+<section class="chapter assembly" id="habilidades">
+  <h2 class="tab steel">caja de herramientas</h2>
+  <div class="skills">
+    <div class="reveal"><h3>Diseño mecánico</h3><ul><li>Solid Edge</li></ul></div>
+    <div class="reveal"><h3>Electrónica y control</h3><ul><li>Soldadura</li><li>Montaje de drones FPV</li><li>Radio ExpressLRS</li><li>Vídeo analógico 5,8 GHz</li><li>Arduino</li></ul></div>
+    <div class="reveal"><h3>Programación y cálculo</h3><ul><li>C</li><li>Python</li><li>Wolfram Mathematica</li><li>Redes neuronales desde cero</li><li>HTML, CSS y JavaScript</li></ul></div>
+    <div class="reveal"><h3>Fabricación</h3><ul><li>Impresión 3D (nivel básico)</li></ul></div>
+    <div class="reveal"><h3>Idiomas</h3><ul><li>Español</li><li>Euskera</li><li>Inglés</li></ul></div>
+  </div>
+</section>
+
+<!-- ================= SOBRE MÍ ================= -->
+<section class="chapter" id="sobre-mi">
+  <h2 class="tab black">quién monta esto</h2>
+  <div class="about">
+    <img class="photo" src="media/eder.webp" width="900" height="1598" loading="lazy"
+         alt="Eder Diez de pie en el monte, con chaqueta y braga de cuello negras, valle y nubes detrás">
+    <div>
+      <p>Estudio Ingeniería Mecánica en la UPV/EHU desde 2025. Fuera de clase monto y sueldo mis propios drones FPV. Me gusta diseñar, montar, probar, fallar y mejorar. Busco prácticas o una beca.</p>
+      <p class="tech muted">Ubicación · Bilbao</p>
+      <h3>En mi tiempo libre</h3>
+      <p>Programo cualquier cosa que necesite o que crea necesaria. Leo literatura clásica (me gusta bastante Dostoievski), historia y filosofía.</p>
+    </div>
+  </div>
+</section>
+
+<a class="strip" href="#contacto">hablemos</a>
+
+<!-- ================= CONTACTO ================= -->
+<section class="band dark" id="contacto">
+  <div class="cols">
+    <div>
+      <h2>Contacto</h2>
+      <p>Abierto a prácticas, becas y primer empleo en ingeniería.</p>
+      <ul class="contact-links">
+        <li><span>Correo</span> <a class="res" href="mailto:ederdiezgomez@gmail.com">ederdiezgomez@gmail.com</a></li>
+        <li><span>GitHub</span> <a class="res" href="https://github.com/ederdiez" data-github>github.com/ederdiez</a></li>
+      </ul>
+    </div>
+    <form id="contact-form">
+      <label>Nombre <input name="nombre" required autocomplete="name"></label>
+      <label>Correo <input name="email" type="email" required autocomplete="email"></label>
+      <label>Mensaje <textarea name="mensaje" rows="5" required></textarea></label>
+      <button class="ctl signal" type="submit">Enviar</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Eder Diez Gómez · portfolio</span>
+    <a href="https://github.com/ederdiez" data-github>github.com/ederdiez</a>
+    <span>© <span class="year-now">2026</span></span>
+  </div>
+</footer>
+</body>
+</html>

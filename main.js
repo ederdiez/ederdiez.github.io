@@ -111,14 +111,23 @@ if (repoBox && GITHUB_USER) {
     .catch(() => {}); // si falla la API se queda la tarjeta de GEVS
 }
 
-// ----- Formulario de contacto: abre el correo del visitante (sin servidor) -----
+// ----- Formulario de contacto: lo envía FormSubmit al correo (sin servidor propio) -----
 const form = document.getElementById("contact-form");
 if (form) {
-  form.addEventListener("submit", (e) => {
+  const msg = form.querySelector(".form-msg"), btn = form.querySelector("button");
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const d = new FormData(form);
-    const subject = encodeURIComponent("Contacto desde el portfolio — " + d.get("nombre"));
-    const body = encodeURIComponent(d.get("mensaje") + "\n\n— " + d.get("nombre") + " (" + d.get("email") + ")");
-    location.href = `mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+    btn.disabled = true; msg.textContent = "Enviando…";
+    const d = Object.fromEntries(new FormData(form));
+    d._subject = "Contacto desde el portfolio — " + d.nombre;
+    d._template = "table";
+    try {
+      const r = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(d),
+      });
+      if (!r.ok || String((await r.json()).success) !== "true") throw 0;
+      form.reset(); msg.textContent = "Enviado. Te responderé pronto.";
+    } catch { msg.textContent = "No se pudo enviar. Escríbeme a " + CONTACT_EMAIL; }
+    btn.disabled = false;
   });
 }
